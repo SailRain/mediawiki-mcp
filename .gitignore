@@ -1,0 +1,14 @@
+/dist/
+/node_modules/
+/coverage/
+.env*
+*.tgz
+*.log
+*.pem
+*.key
+.DS_Store
+/.codex/
+/.vscode/
+/config*.json
+/.idea/
+*.tsbuildinfo

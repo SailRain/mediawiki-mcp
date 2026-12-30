@@ -1,0 +1,9 @@
+{
+  "sites": {
+    "docs": {
+      "apiUrl": "https://www.mediawiki.org/w/api.php",
+      "auth": "anonymous",
+      "mode": "read"
+    }
+  }
+}

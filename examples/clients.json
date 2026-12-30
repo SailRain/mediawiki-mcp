@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mediawiki": {
+      "command": "mediawiki-mcp",
+      "args": ["serve"]
+    }
+  }
+}

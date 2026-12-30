@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "mediawiki": {
+      "type": "stdio",
+      "command": "mediawiki-mcp",
+      "args": ["serve"]
+    }
+  }
+}

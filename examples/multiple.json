@@ -1,0 +1,16 @@
+{
+  "sites": {
+    "reference": {
+      "apiUrl": "https://reference.example.org/w/api.php"
+    },
+    "atlas": {
+      "apiUrl": "https://wiki.example.org/api.php",
+      "auth": "oauth",
+      "mode": "edit",
+      "credentialEnv": "MW_MCP_ATLAS",
+      "editNamespaces": [0, 2],
+      "summarySuffix": "(AI-assisted)",
+      "instructions": "Use US spelling. Check citations and linked articles before publishing."
+    }
+  }
+}

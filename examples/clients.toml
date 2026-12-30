@@ -1,0 +1,4 @@
+[mcp_servers.mediawiki]
+command = "mediawiki-mcp"
+args = ["serve"]
+startup_timeout_sec = 60
